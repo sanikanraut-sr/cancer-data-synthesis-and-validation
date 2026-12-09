@@ -1,0 +1,4 @@
+variable_name,data_type
+GENDER,factor
+ETHNICITY,factor
+VITALSTATUS,factor

@@ -1,0 +1,10 @@
+metric,value
+Package,synthpop
+Package version,1.9.3
+Original records,1871605
+Synthetic records,100000
+Variables synthesised,3
+Synthesis methods,"sample, cart, cart"
+Random seed,20261209
+Original missing ethnicity values,90494
+Synthetic missing ethnicity values,4754

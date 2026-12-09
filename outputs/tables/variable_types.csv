@@ -1,0 +1,13 @@
+variable_name,data_type
+PATIENTID,numeric
+GENDER,numeric
+ETHNICITY,character
+DEATHCAUSECODE_1A,character
+DEATHCAUSECODE_1B,character
+DEATHCAUSECODE_1C,character
+DEATHCAUSECODE_2,character
+DEATHCAUSECODE_UNDERLYING,character
+DEATHLOCATIONCODE,character
+VITALSTATUS,character
+VITALSTATUSDATE,Date
+LINKNUMBER,numeric

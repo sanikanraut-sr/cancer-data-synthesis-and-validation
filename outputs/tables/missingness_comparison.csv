@@ -1,0 +1,4 @@
+variable,original_missing,synthetic_missing,original_missing_percentage,synthetic_missing_percentage,difference_percentage_points
+GENDER,0,0,0,0,0
+ETHNICITY,90494,4754,4.835101423644412,4.754,-0.08110142364441231
+VITALSTATUS,0,0,0,0,0

@@ -1,0 +1,10 @@
+VITALSTATUS,total_records,records_with_death_information,records_without_death_information,percentage_with_death_information
+A,1232237,0,1232237,0
+D,635048,625460,9588,98.49
+D3,12,1,11,8.33
+D4,229,38,191,16.59
+D5,940,252,688,26.81
+X,3,0,3,0
+X2,45,0,45,0
+X4,84,1,83,1.19
+X5,3007,29,2978,0.96
