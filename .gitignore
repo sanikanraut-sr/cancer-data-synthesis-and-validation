@@ -1,0 +1,21 @@
+
+# Original, processed and generated datasets
+data/
+
+# R data files
+*.rds
+*.RData
+*.Rdata
+
+# RStudio temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.tmp
+*.bak
